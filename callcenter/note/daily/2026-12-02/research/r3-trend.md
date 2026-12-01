@@ -2,13 +2,13 @@
 > 期限後の短い形。企画・仮説なし。
 
 ## 今日の結論
-- 新しい熱は今日もなし（A01〜A03・A11）。検索で出たのは7日より前の項目のみ（題材にしない）。
+- 新しい熱は今日もなし（A01〜A03・A11）。7日より前の項目は題材にしない。
 
 ## 見つけたこと
 | アカウント | 見つけたこと | 事実／推測 | 出典 |
 |---|---|---|---|
-| A01 | この7日の公式発表は見つからず（変更履歴は7日より前の項目のみ） | 事実（検索の要約・原文未確認） | https://code.claude.com/docs/en/changelog |
-| A03 | MEO に関わる新機能は見つからず（Googleビジネスプロフィールの話は7日より前のみ） | 事実（検索の要約・原文未確認） | https://developers.google.com/my-business/content/latest-updates?hl=ja |
+| A01 | この7日の公式発表は見つからず（7日より前の項目のみ） | 事実（検索の要約・原文未確認） | https://code.claude.com/docs/en/changelog |
+| A03 | MEO の新機能は見つからず（7日より前のみ） | 事実（検索の要約・原文未確認） | https://developers.google.com/my-business/content/latest-updates |
 | A02・A11 | 新しい発表なし | 事実（見つからず） | — |
 
 ## DS への一言
