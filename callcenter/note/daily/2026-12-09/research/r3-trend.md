@@ -8,7 +8,7 @@
 | アカウント | 見つけたこと | 事実／推測 | 出典 |
 |---|---|---|---|
 | A01 | この7日の公式発表は確かめられず（第三者の記載のみ・題材にしない） | 事実（検索の要約・原文未確認） | https://code.claude.com/docs/en/changelog |
-| A03 | MEO の公式の新機能は見つからず（第三者のまとめのみ・題材にしない） | 事実（検索の要約・原文未確認） | https://support.google.com/business/answer/15719905?hl=en |
+| A03 | MEO の公式の新機能は見つからず（第三者のみ・題材にしない） | 事実（検索の要約・原文未確認） | https://support.google.com/business/answer/15719905?hl=en |
 | A02・A11 | 新しい発表なし | 事実（見つからず） | — |
 
 ## DS への一言
