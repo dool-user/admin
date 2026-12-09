@@ -9,7 +9,7 @@
 ## 見つけたこと
 | アカウント | 見つけたこと | 事実／推測 | 出典 |
 |---|---|---|---|
-| 全体 | inbox は README のみ。articles 33行（校正待ち28・企画5）、URL・販売数の記入0行（売れた数0ではない。売れた数は未計測） | 事実（0） | note/inbox/・out/articles.csv |
+| 全体 | inbox は README のみ。articles 33行（校正待ち28・企画5）、URL・販売数の記入0行（売れた数は未計測） | 事実（0） | note/inbox/・out/articles.csv |
 | A03・A11 | フォームURL2つ空・相談0件 | 事実（0） | launch/settings.json・moving/out/inquiries.csv |
 | 全体 | 12/9：なし（チャット：発言なし）・daily全体7,044字（.md合計） | 事実 | センター長の確認・daily/log.csv |
 
