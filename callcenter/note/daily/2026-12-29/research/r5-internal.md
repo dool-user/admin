@@ -10,7 +10,7 @@
 | アカウント | 見つけたこと | 事実／推測 | 出典 |
 |---|---|---|---|
 | 全体 | inboxはREADMEのみ。articles 33行（校正待ち28・企画5）、URL・販売数は記入0行（≠売れた数0） | 事実 | note/inbox/・out/articles.csv |
-| A03・A11 | フォームURL2つ空・A11相談は記入0行（フォームURL未設定）・A11価格0＝無料の予定価格 | 事実 | launch/settings.json・moving/out/inquiries.csv |
+| A03・A11 | フォームURL2つ空・A11相談は記入0行（フォームURL未設定） | 事実 | launch/settings.json・moving/out/inquiries.csv |
 | 全体 | 12/28：なし（チャット：発言なし）・daily全体7,052字 | 事実 | センター長の確認・daily/log.csv |
 
 ## DS への一言
